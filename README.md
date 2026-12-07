@@ -15,7 +15,7 @@ The primary objective was to gain a practical understanding of:
 - Medical imaging interoperability
 - Troubleshooting DICOM connectivity issues
 
-This lab was created to better understand how medical imaging devices and applications communicate with PACS systems, as well as to simulate customer DICOM configurations in a controlled environment.
+This lab was mainly created to gain a better understanding on how Keeler product needs to be configured to use its DICOM capabilities, it was primarily for training exercise. However, executing this project it allowed me to have a better understanding on how medical imaging devices and applications communicate with PACS systems.
 
 ---
 
@@ -25,10 +25,10 @@ This lab was created to better understand how medical imaging devices and applic
 |------------|-----------|
 | Ubuntu Desktop 24.04 LTS | Virtual Machine Operating System |
 | Orthanc | Open-source PACS Server |
-| VirtualBox / Hyper-V / VMware | Virtualization Platform |
+| VirtualBox | Virtualization Platform |
 | DICOM Protocol | Medical Imaging Communication Standard |
 | Kinexis | Imaging Application |
-| Wireshark (Optional) | Network Analysis |
+| Wireshark | Network Analysis |
 
 ---
 
@@ -78,7 +78,6 @@ This lab was created to better understand how medical imaging devices and applic
 - Learn Linux system administration.
 - Gain familiarity with medical imaging infrastructure.
 - Capture troubleshooting procedures.
-- Build a portfolio project combining healthcare technology and networking.
 
 ---
 
@@ -90,8 +89,8 @@ Create an Ubuntu Desktop virtual machine with:
 
 | Setting | Value |
 |----------|----------|
-| Operating System | Ubuntu Desktop 24.04 LTS |
+| Operating System | Ubuntu Desktop 26.04 LTS |
 | CPU | 2 vCPUs |
 | Memory | 4 GB |
 | Storage | 25 GB |
-| Network | Bridged Adapter |
+| Network | NAT + HOST-ONLY |
